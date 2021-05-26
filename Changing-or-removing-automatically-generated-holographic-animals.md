@@ -1,4 +1,4 @@
-Due to how `ThingDefGenerator_Holo` works and when it executes, it is not possible to change or remove auto-generated holo animals via xml. It is, however, possible to perform changes to the desired animal from the list of holo animals to generate using C# and a few Harmony patches.
+Due to how `ThingDefGenerator_Holo` works and when it executes, it is not possible to change or remove auto-generated holo animals via xml. It is, however, possible to perform changes to the desired animal using C# and a few Harmony patches.
 
 ## Examples:
 
