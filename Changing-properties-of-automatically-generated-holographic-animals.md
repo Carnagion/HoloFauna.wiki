@@ -1,0 +1,10 @@
+Due to how `ThingDefGenerator_Holo` works and when it executes, it is not possible to remove auto-generated holo animals via xml. It is, however, possible to remove the desired animal from the list of holo animals to generate using C# and a simple Harmony patch.
+
+## Examples:
+
+The following is a prefix method that prevents holographic thrumbos from being generated. This needs to be executed as a Harmony patch. More information can be found on [Harmony's documentation website](https://harmony.pardeike.net/articles/intro.html).
+```
+public static bool Prefix_HoloCounterPartsToGenerate() //method name not important
+{
+}
+```
