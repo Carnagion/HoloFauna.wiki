@@ -2,9 +2,11 @@ Due to how `ThingDefGenerator_Holo` works and when it executes, it is not possib
 
 ## Examples:
 
-The following is a prefix method that prevents holographic thrumbos from being generated. This needs to be executed as a Harmony patch. More information can be found on [Harmony's documentation website](https://harmony.pardeike.net/articles/intro.html).
+The following is a postfix method that prevents holographic thrumbos from being generated. This needs to be executed as a Harmony patch. More information can be found on [Harmony's documentation website](https://harmony.pardeike.net/articles/intro.html).
 ```csharp
-public static bool Prefix_HoloCounterPartsToGenerate() //method name not important
+public static void Prefix_HoloCounterpartsToGenerate() //method name not important; just needs to execute right after HoloCounterpartsToGenerate()
 {
+    HoloFauna.ThingDefGenerator_Holo.holoThingDefsToGenerate.Remove(ThingDef.Named("HoloFauna_HoloThrumbo"));
+    HoloFauna.ThingDefGenerator_Holo.holoKindDefsToGenerate.Remove(ThingDef.Named("HoloFauna_HoloThrumbo"));
 }
 ```
