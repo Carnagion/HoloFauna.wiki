@@ -1,0 +1,1 @@
+In most cases, custom holographic animals would be added via xml or xpatch patching. Regular patch operations (`PatchOperationRemove`, `PatchOperationAdd`, etc) will suffice if you need to change any of their properties.
