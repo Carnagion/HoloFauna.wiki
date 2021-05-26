@@ -8,5 +8,5 @@ This essentially includes going through each animal in the def database, checkin
 - Mod integrations do not apply to custom holographic animals. This is an intentional feature, since the idea is that custom holographic animals are not touched by any of the code. Xpath patching can be used to accomplish mod integrations with custom holo animals.
 - Mod settings do not apply to custom holographic animals. Again, intentional feature. Since the only setting at the moment is colour, it is very easy to just edit the colour properties in HoloFauna's mod files.
 
-## Some examples of custom holographic animals:
+## Examples:
 See [Races_Animal_Holo.xml](https://github.com/Carnagion/HoloFauna/blob/ca9d5f0c3cd2f9773394d48601db5cf9af3e3ace/Defs/ThingDefs_Races/Races_Animal_Holo.xml), [Patches_VanillaExpanded.VAEAU.xml](https://github.com/Carnagion/HoloFauna/blob/ca9d5f0c3cd2f9773394d48601db5cf9af3e3ace/Patches/Patches_VanillaExpanded.VAEAU.xml), and [Patches_OskarPotocki.VanillaFactionsExpanded.Core.xml](https://github.com/Carnagion/HoloFauna/blob/ca9d5f0c3cd2f9773394d48601db5cf9af3e3ace/Patches/Patches_OskarPotocki.VanillaFactionsExpanded.Core.xml). These add holo boomalopes, holo boomrats, and holo boombats, along with the relevant patches and mod integrations.
