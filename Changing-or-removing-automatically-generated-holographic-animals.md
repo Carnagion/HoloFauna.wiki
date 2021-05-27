@@ -6,7 +6,7 @@ The following is a postfix method that prevents holographic thrumbos from being 
 ```csharp
 public static void Postfix_HoloCounterpartsToGenerate() //method name not important; just needs to execute right after HoloCounterpartsToGenerate()
 {
-    HoloFauna.ThingDefGenerator_Holo.holoThingDefsToGenerate.Remove(ThingDef.Named("HoloFauna_HoloThrumbo"));
-    HoloFauna.ThingDefGenerator_Holo.holoKindDefsToGenerate.Remove(PawnKindDef.Named("HoloFauna_HoloThrumbo"));
+    HoloFauna.ThingDefGenerator_Holo.holoThingDefsToGenerate.Remove(ThingDef.Named("Thrumbo"));
+    HoloFauna.ThingDefGenerator_Holo.holoKindDefsToGenerate.Remove(PawnKindDef.Named("Thrumbo"));
 }
 ```
