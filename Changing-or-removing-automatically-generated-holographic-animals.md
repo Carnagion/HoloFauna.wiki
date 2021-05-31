@@ -1,4 +1,4 @@
-Due to how `ThingDefGenerator_Holo` works and when it executes, it is not possible to change or remove auto-generated holo animals via xml. It is, however, possible to perform changes to the desired animal using C# and a few Harmony patches.
+Due to how [ThingDefGenerator_Holo](https://github.com/Carnagion/HoloFauna/blob/819f3615d8bdfa03471a142abcdfe3bb6fcdd2ad/Source/HoloFauna/HoloFauna/ThingDefGenerator_Holo.cs) works and when it executes, it is not possible to change or remove auto-generated holo animals via xml. It is, however, possible to perform changes to the desired animal using C# and a few Harmony patches.
 
 ## Examples:
 
