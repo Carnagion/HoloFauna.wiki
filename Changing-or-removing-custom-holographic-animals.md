@@ -13,5 +13,9 @@ The following example removes holo boomalopes.
     <Operation Class="PatchOperationRemove">
         <xpath>/Defs/ThingDef[defName="HoloFauna_HoloBoomalope"]</xpath>
     </Operation>
+
+    <Operation Class="PatchOperationRemove">
+        <xpath>/Defs/PawnKindDef[defName="HoloFauna_HoloBoomalope"]</xpath>
+    </Operation>
 </Patch>
 ```
