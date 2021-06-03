@@ -4,17 +4,20 @@ As for changing their properties, it is not possible through xpath patching sinc
 
 ## Examples ##
 
-The following code can be run as a pass-through postfix using Harmony, to patch `ImpliedHoloAnimalKindDefs()` and remove holographic thrumbos.
+The following code can be run as a pass-through postfix using Harmony, to patch `ImpliedHoloAnimalThingDefs()` and make holographic thrumbos have a movement speed of 10.
 
 ```csharp
-//method and parameter names do not matter; it only needs to be run as a pass-through postfix to ImpliedHoloAnimalKindDefs()
-public static IEnumerable<PawnKindDef> Postfix_ImpliedHoloAnimalKindDefs(IEnumerable<PawnKindDef> existingHoloKindDefs)
+//method and parameter names do not matter; it only needs to be run as a pass-through postfix to ImpliedHoloAnimalThingDefs()
+public static IEnumerable<ThingDef> Postfix_ImpliedHoloAnimalThingDefs(IEnumerable<ThingDef> existingHoloThingDefs)
 {
-    IEnumerable<PawnKindDef> newHoloKindDefs = existingHoloKindDefs;
-    newHoloKindDefs.RemoveAll(holoKindDef => holoKindDef.defName == "HoloFauna_HoloThrumbo");
-    foreach (PawnKindDef holoKind in newHoloKindDefs)
+    IEnumerable<ThingDef> newHoloThingDefs = existingHoloThingDefs;
+    foreach (ThingDef holoThing in newHoloThingDefs)
     {
-        yield return holoKind;
+        if (holoThing.defName == "HoloFauna_HoloThrumbo")
+        {
+            holoThing.statBases.Find(statModifier => statModifier.stat == StatDefOf.MoveSpeed).value = 10f;
+        }
+        yield return holoThing;
     }
 }
 ```
