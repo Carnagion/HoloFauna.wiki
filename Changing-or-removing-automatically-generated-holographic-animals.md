@@ -6,7 +6,7 @@ As for changing their properties, it is not possible through xpath patching sinc
 
 The following code can be run as a pass-through postfix using Harmony, to patch `ImpliedHoloAnimalKindDefs()` and remove holographic thrumbos.
 
-```
+```csharp
 //method and parameter names do not matter; it only needs to be run as a pass-through postfix to ImpliedHoloAnimalKindDefs()
 public static IEnumerable<PawnKindDef> Postfix_ImpliedHoloAnimalKindDefs(IEnumerable<PawnKindDef> existingHoloKindDefs)
 {
