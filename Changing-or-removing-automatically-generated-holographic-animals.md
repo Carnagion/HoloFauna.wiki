@@ -10,7 +10,7 @@ The following code can be run as a pass-through postfix using Harmony, to patch 
 //method and parameter names do not matter; it only needs to be run as a pass-through postfix to ImpliedHoloAnimalKindDefs()
 public static IEnumerable<PawnKindDef> Postfix_ImpliedHoloAnimalKindDefs(IEnumerable<PawnKindDef> existingHoloKindDefs)
 {
-    newHoloKindDefs = existingHoloKindDefs;
+    IEnumerable<PawnKindDef> newHoloKindDefs = existingHoloKindDefs;
     newHoloKindDefs.RemoveAll(holoKindDef => holoKindDef.defName == "HoloFauna_HoloThrumbo");
     foreach (PawnKindDef holoKind in newHoloKindDefs)
     {
