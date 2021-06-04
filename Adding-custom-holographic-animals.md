@@ -7,7 +7,7 @@ This essentially includes going through each animal in the def database, checkin
 
 - Any custom holographic animals *must* follow the `defName` conventions outlined above, otherwise it will not be recognised as a holo animal, which can lead to copies of the animal or weird names, such as "holo holo animal".
 - Mod integrations do not apply to custom holographic animals. This is an intentional feature, since the idea is that custom holographic animals are not touched by any of the code. Xpath patching can be used to accomplish mod integrations with custom holo animals.
-- Mod settings do not apply to custom holographic animals. Again, intentional feature. Since the only setting at the moment is colour, it is very easy to just edit the colour properties in HoloFauna's mod files.
+- Mod settings do not apply to custom holographic animals by default. Again, intentional feature, but it is possible to change this in the mod settings menu.
 
 ## Examples:
 
