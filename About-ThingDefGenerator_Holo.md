@@ -1,4 +1,4 @@
-[ThingDefGenerator_Holo](https://github.com/Carnagion/HoloFauna/blob/main/Source/HoloFauna/HoloFauna/ThingDefGenerator_Holo.cs) is the class that handles most of the holographic animals' automatic generation. It contains the methods that check for existing holographic animals, generate new `ThingDef`s and `PawnKindDef`s, and apply mod integrations.
+[ThingDefGenerator_Holo](https://github.com/Carnagion/HoloFauna/blob/main/Source/HoloFauna/HoloFauna/HarmonyPatches/ThingDefGenerator_Holo.cs) is the class that handles most of the holographic animals' automatic generation. It contains the methods that check for existing holographic animals, generate new `ThingDef`s and `PawnKindDef`s, and apply mod integrations.
 
 The process can be summarised as follows:
 - Check for specific mods and create a list of `Type`s to use later
