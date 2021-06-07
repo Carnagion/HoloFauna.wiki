@@ -1,6 +1,6 @@
-Since [ThingDefGenerator_Holo](https://github.com/Carnagion/HoloFauna/blob/main/Source/HoloFauna/HoloFauna/ThingDefGenerator_Holo.cs) runs just before other `DefGenerator` classes, anything from a mod's xml files would already be loaded and patches would already be applied. This makes it possible to add custom holographic animals via xml.
+Since [ThingDefGenerator_Holo](https://github.com/Carnagion/HoloFauna/blob/main/Source/HoloFauna/HoloFauna/HarmonyPatches/ThingDefGenerator_Holo.cs) runs just before other `DefGenerator` classes, anything from a mod's xml files would already be loaded and patches would already be applied. This makes it possible to add custom holographic animals via xml.
 
-Before generating holographic counterparts, a [list of animals to exclude is created](https://github.com/Carnagion/HoloFauna/blob/main/Source/HoloFauna/HoloFauna/ThingDefGenerator_Holo.cs#L41).
+Before generating holographic counterparts, a [list of animals to exclude is created](https://github.com/Carnagion/HoloFauna/blob/main/Source/HoloFauna/HoloFauna/HarmonyPatches/ThingDefGenerator_Holo.cs#L41).
 This essentially includes going through each animal in the def database, checking whether an animal with the `"HoloFauna_Holo"` prefix + its `defName` exists, and whether it is a holographic animal itself. Animals that already have a holographic counterpart or are holographic animals themselves will be excluded from the auto-generation process.
 
 ## Some things to watch out for:
